@@ -1,0 +1,6 @@
+{
+  "name": "Qrthings",
+  "description": "Generate, organize, and track custom QR codes with ease.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
